@@ -3,53 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#17121f">
+  <meta name="theme-color" content="#160f17">
   <meta name="description" content="العد التنازلي لفرح إبراهيم وإيمان — 13 مارس 2027">
-  <title>باقي على فرحتنا ❤️</title>
+  <title>إبراهيم & إيمان | حكاية عمر</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <main class="page">
-    <div class="top-label"><span class="heart">♥</span> يوم من أجمل أيام العمر</div>
+  <div class="grain"></div>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <main class="shell">
+    <nav class="nav">
+      <a class="brand" href="#" aria-label="بداية الصفحة"><span class="brand-mark">♥</span><span>حكاية عمر</span></a>
+      <span class="nav-date">13 . 03 . 2027</span>
+    </nav>
+
     <section class="hero">
-      <div class="eyebrow">احفظوا التاريخ… الفرحة قربت</div>
-      <h1>إبراهيم <span class="amp">&</span> إيمان</h1>
-      <p class="intro">حكايتنا الحلوة هتبدأ فصل جديد…<br>مستنيين اليوم اللي يجمعنا بكل اللي بنحبهم ❤️</p>
-
-      <div class="date-pill">
-        <span>السبت</span><i></i><span>13 مارس 2027</span><i></i><span>الساعة 7 مساءً</span>
+      <div class="ornament"><span></span> بِسْمِ اللهِ نَبْدَأُ حِكَايَتَنَا <span></span></div>
+      <p class="kicker">THE WEDDING COUNTDOWN</p>
+      <h1>إبراهيم <em>&</em> إيمان</h1>
+      <p class="subtitle">كل الحكايات الحلوة ليها بداية…<br>وبدايتنا يوم ما نكون سوا.</p>
+      <div class="date-line">
+        <span>السبت</span><b></b><span>13 مارس 2027</span><b></b><span>7:00 مساءً</span>
       </div>
 
-      <div class="countdown-wrap">
-        <div class="countdown-heading"><span></span> فاضل على فرحتنا <span></span></div>
-        <div class="countdown" aria-live="polite">
-          <div class="time-card"><strong id="days">---</strong><span>يوم</span></div>
-          <div class="time-card"><strong id="hours">--</strong><span>ساعة</span></div>
-          <div class="time-card"><strong id="minutes">--</strong><span>دقيقة</span></div>
-          <div class="time-card seconds-card"><strong id="seconds">--</strong><span>ثانية</span></div>
+      <section class="timer-panel" aria-label="الوقت المتبقي على الفرح">
+        <div class="timer-title"><span class="line"></span><span>والقلب بيعدّ الأيام</span><span class="line"></span></div>
+        <div class="timer" aria-live="polite">
+          <div class="unit"><strong id="days">---</strong><span>يوم</span></div>
+          <div class="colon">:</div>
+          <div class="unit"><strong id="hours">--</strong><span>ساعة</span></div>
+          <div class="colon">:</div>
+          <div class="unit"><strong id="minutes">--</strong><span>دقيقة</span></div>
+          <div class="colon">:</div>
+          <div class="unit"><strong id="seconds">--</strong><span>ثانية</span></div>
         </div>
-        <p class="live-note"><span class="live-dot"></span> كل ثانية بتقربنا من اللحظة المنتظرة</p>
+        <div class="timer-foot"><i></i> كل ثانية بتقربنا من أجمل يوم <i></i></div>
+      </section>
+
+      <div class="music-card">
+        <button class="play-button" id="musicToggle" type="button" aria-label="تشغيل الأغنية" disabled>
+          <span id="playIcon">▶</span>
+        </button>
+        <div class="music-info">
+          <strong id="musicTitle">أغنيتنا… لسه بنختارها</strong>
+          <span id="musicStatus">هنضيف أغنيتكم المفضلة هنا ❤️</span>
+        </div>
+        <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <audio id="weddingAudio" preload="none" loop>
+          <source src="music.mp3" type="audio/mpeg">
+        </audio>
       </div>
-      <div class="bottom-heart">♥</div>
     </section>
 
-    <section class="details">
-      <div class="detail-card">
-        <div class="detail-icon">✦</div>
-        <div><small>المكان</small><h2>منتجع جومانا</h2><p>الزقازيق</p></div>
-      </div>
-      <div class="detail-card">
-        <div class="detail-icon">♡</div>
-        <div><small>الموعد</small><h2>السبت 13 / 3 / 2027</h2><p>نستناكم من الساعة 7 مساءً</p></div>
-      </div>
+    <section class="info-grid">
+      <article class="info-card">
+        <div class="info-icon">✧</div>
+        <div><span>المكان</span><h2>منتجع جومانا</h2><p>الزقازيق</p></div>
+      </article>
+      <article class="info-card">
+        <div class="info-icon">♡</div>
+        <div><span>ميعادنا</span><h2>السبت، 13 مارس</h2><p>في انتظاركم الساعة 7 مساءً</p></div>
+      </article>
     </section>
 
-    <footer>اللهم بارك لنا وبارك علينا واجمع بيننا في خير <span>♥</span></footer>
+    <footer>
+      <div class="footer-heart">♥</div>
+      <p>اللهم بارك لنا وبارك علينا واجمع بيننا في خير</p>
+      <small>WITH LOVE, IBRAHIM & EMAN</small>
+    </footer>
   </main>
   <script src="script.js"></script>
 </body>
